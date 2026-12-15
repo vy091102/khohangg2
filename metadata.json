@@ -1,0 +1,6 @@
+{
+  "name": "Forno Rosso — Pizza Lò Củi Thủ Công",
+  "description": "Cửa hàng pizza nướng lò củi thủ công phong cách Napoli với bột ủ men tự nhiên 72 giờ, nguyên liệu tươi chọn lọc và đặt món trực tuyến.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
